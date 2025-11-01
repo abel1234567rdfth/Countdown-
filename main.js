@@ -22,7 +22,7 @@ replay.addEventListener("click", () => {
 });
 function runAnimation() {
   nums.forEach((num, idx) => {
-    const nextToLast = nums.length - 1 + 1 - 1;
+    const nextToLast = nums.length - 1;
 
     num.addEventListener("animationend", (e) => {
       console.log(num.textContent, e.animationName);
